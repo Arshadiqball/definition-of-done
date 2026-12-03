@@ -1,0 +1,16 @@
+{
+  "checks": [
+    {
+      "id": "test",
+      "done": true
+    },
+    {
+      "id": "note",
+      "done": true
+    },
+    {
+      "id": "review",
+      "done": true
+    }
+  ]
+}
